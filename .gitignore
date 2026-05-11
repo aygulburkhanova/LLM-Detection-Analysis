@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Model files (too large for GitHub)
+models/
+*.pkl
+*.joblib
+*.h5
+*.pth
+*.pt
+
+# Dataset files (too large for GitHub)
+*.csv
+*.json
+*.xlsx
+*.xls
+*.parquet
+kagglehub/
+data/
+dataset/
+
+# Figures and images (optional - remove if you want to share figures)
+article_figures/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+logs/
+tmp/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# pytype
+.pytype/
+
+# Operating System files
+Thumbs.db
+Desktop.ini
+ehthumbs.db
